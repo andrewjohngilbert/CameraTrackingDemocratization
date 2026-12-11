@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-81D6829LG0"></script>
@@ -10,18 +10,50 @@
     gtag('config', 'G-81D6829LG0');
   </script>
 
-  <!-- Canonical (update to your final URL) -->
-  <link rel="canonical" href="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Camera Tracking Systems and their Democratisation</title>
+  <meta name="description" content="Camera Tracking Systems and their Democratisation – a web version of the SMPTE Motion Imaging Journal technical paper.">
+  <meta name="keywords" content="Camera Tracking, OpenCV, Blender, After Effects, Unreal Engine, Optic Flow, Virtual Production, Noise, Resolution, SMPTE, Irene Muñoz López, Andrew Gilbert">
+  <meta name="author" content="Irene Muñoz López, Andrew Gilbert">
+  <link rel="canonical" href="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/">
 
-  <!-- Structured data (JSON-LD) – adjust if needed -->
+  <!-- Sharing previews -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/">
+  <meta property="og:title" content="Camera Tracking Systems and their Democratisation">
+  <meta property="og:description" content="Comparison of camera tracking systems (OpenCV, Blender, After Effects) and their accessibility to the general public under varying noise and resolution.">
+  <meta property="og:image" content="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/CameraTracking_Democratisation_Overview.jpg">
+  <meta property="og:image:width" content="1866">
+  <meta property="og:image:height" content="759">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Camera Tracking Systems and their Democratisation">
+  <meta name="twitter:description" content="Comparison of camera tracking systems (OpenCV, Blender, After Effects) and their accessibility to the general public under varying noise and resolution.">
+  <meta name="twitter:image" content="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/CameraTracking_Democratisation_Overview.jpg">
+
+  <!-- Google Scholar -->
+  <meta name="citation_title" content="Camera Tracking Systems and their Democratisation">
+  <meta name="citation_author" content="Irene Muñoz López">
+  <meta name="citation_author" content="Andrew Gilbert">
+  <meta name="citation_publication_date" content="2026">
+  <meta name="citation_journal_title" content="SMPTE Motion Imaging Journal">
+  <meta name="citation_doi" content="10.5594/JMI.2026/9GPF670">
+  <meta name="citation_pdf_url" content="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/CameraTracking_Democratisation_Paper.pdf">
+
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "ScholarlyArticle",
     "headline": "Camera Tracking Systems and their Democratisation",
     "author": [
-      { "@type": "Person", "name": "Irene Muñoz López" },
-      { "@type": "Person", "name": "Andrew Gilbert" }
+      {
+        "@type": "Person",
+        "name": "Irene Muñoz López"
+      },
+      {
+        "@type": "Person",
+        "name": "Andrew Gilbert"
+      }
     ],
     "datePublished": "2026-01-26",
     "publisher": {
@@ -29,7 +61,7 @@
       "name": "SMPTE Motion Imaging Journal"
     },
     "url": "https://andrewjohngilbert.github.io/CameraTrackingDemocratization/",
-    "image": "assets/camera-tracking-teaser.jpg",
+    "image": "https://andrewjohngilbert.github.io/CameraTrackingDemocratization/assets/camera-tracking-teaser.jpg",
     "description": "Web version of the SMPTE Motion Imaging Journal technical paper on camera tracking systems and their democratisation, comparing markerless tracking tools and an OpenCV-based tracker under varying noise and resolution.",
     "keywords": [
       "Camera Tracking",
@@ -45,169 +77,79 @@
   }
   </script>
 
-  <meta charset="utf-8">
-  <meta name="description" content="Camera Tracking Systems and their Democratisation – a web version of the SMPTE Motion Imaging Journal technical paper.">
-  <meta property="og:title" content="Camera Tracking Systems and their Democratisation"/>
-  <meta property="og:description" content="Comparison of camera tracking systems (OpenCV, Blender, After Effects) and their accessibility to the general public under varying noise and resolution."/>
-  <meta property="og:url" content="https://andrewjohngilbert.github.io/CameraTrackingDemocratization/"/>
-  <meta property="og:image" content="assets/camera-tracking-teaser.jpg" />
-  <meta property="og:image:width" content="1200"/>
-  <meta property="og:image:height" content="630"/>
-
-  <meta name="twitter:title" content="Camera Tracking Systems and their Democratisation">
-  <meta name="twitter:description" content="SMPTE technical paper on camera tracking systems, noise and resolution effects, and the democratisation of tracking technology.">
-  <meta name="twitter:image" content="assets/camera-tracking-teaser.jpg">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <meta name="keywords" content="Camera Tracking, OpenCV, Blender, After Effects, Unreal Engine, Optic Flow, Virtual Production, Noise, Resolution, SMPTE, Irene Muñoz López, Andrew Gilbert">
-  <meta name="author" content="Irene Muñoz López, Andrew Gilbert">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Camera Tracking Systems and their Democratisation</title>
-  <link rel="icon" type="image/x-icon" href="static/images/favicon-32x32.png">
-  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
-
-  <!-- Bulma and template CSS (as in your original page) -->
-  <link rel="stylesheet" href="static/css/bulma.min.css">
-  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
-  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
-  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="icon" type="image/png" href="static/images/favicon-32x32.png">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&family=Noto+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="static/css/index.css">
-
-  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
-  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/project.css">
   <script defer src="static/js/fontawesome.all.min.js"></script>
-  <script src="static/js/bulma-carousel.min.js"></script>
-  <script src="static/js/bulma-slider.min.js"></script>
-  <script src="static/js/index.js"></script>
+  <script defer src="static/js/project.js"></script>
 </head>
+<body class="project-page">
 
-<body>
+  <div class="site-bar">
+    <div class="site-bar-inner">
+      <a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a>
+      <nav aria-label="Main site">
+        <a href="https://andrewjohngilbert.github.io/research/">Research</a>
+        <a href="https://andrewjohngilbert.github.io/publications/">Publications</a>
+        <a href="https://andrewjohngilbert.github.io/phd/">PhD opportunities</a>
+      </nav>
+    </div>
+  </div>
 
-<!-- HERO / TITLE BLOCK -->
-<section class="hero">
-  <div class="hero-body">
-    <div class="container is-max-desktop">
-      <div class="columns is-centered">
-        <div class="column has-text-centered">
+  <main>
+  <header class="project-header">
+    <div class="container">
+      <h1 class="publication-title">Camera Tracking Systems and their Democratisation</h1>
+      <div class="publication-authors">
+        <span class="author-block"><a href="https://www.linkedin.com/in/irene-munoz-lopez-iml/" target="_blank" rel="noopener">Irene Muñoz López</a>,</span>
+        <span class="author-block"><a href="https://andrewjohngilbert.github.io/">Andrew Gilbert</a></span>
+      </div>
+      <div class="affiliations">
+        <span>Centre for Creative Arts and Technologies (C-CATS), University of Surrey</span>
+      </div>
+      <p class="author-note">Keywords: Camera Tracking, Open Source Tools, Unreal Engine, Optic Flow</p>
+      <p class="venue">SMPTE Motion Imaging Journal, January/February 2026, doi: 10.5594/JMI.2026/9GPF670</p>
+      <div class="publication-links">
+        <a class="button" href="assets/CameraTracking_Democratisation_Paper.pdf" target="_blank" rel="noopener"><span class="icon"><i class="fas fa-file-pdf" aria-hidden="true"></i></span><span>Paper</span></a>
+      </div>
+    </div>
+  </header>
 
-          <!-- Journal-style keywords line -->
-          <p class="is-size-7 has-text-weight-semibold" style="letter-spacing:.15em; text-transform: uppercase; color:#b64b45;">
-            Technical Paper
-          </p>
-          <p class="is-size-7" style="letter-spacing:.12em; text-transform: uppercase;">
-            <span class="has-text-grey">Keywords</span>
-              Camera Tracking // Open Source Tools // Unreal Engine // Optic Flow
-          </p>
-          <hr style="margin:0.75rem 0 1.5rem;">
-
-          <h1 class="title is-1 publication-title">
-            Camera Tracking Systems and their Democratisation
-          </h1>
-
-          <div class="is-size-5 publication-authors">
-            <span class="author-block">
-              <a href="https://www.linkedin.com/in/irene-munoz-lopez-iml/" target="_blank">Irene Muñoz López,</a>
-              
-            </span>
-            <span class="author-block">
-              <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>
-            </span>
-          </div>
-
-          <div class="is-size-6 publication-authors">
-            <span class="author-block">
-              Centre for Creative Arts and Technologies (C-CATS), University of Surrey
-            </span>
-            <br>
-            <span class="author-block is-size-7 has-text-grey">
-              SMPTE Motion Imaging Journal, January/February 2026. DOI: 10.5594/JMI.2026/9GPF670
-            </span>
-          </div>
-
-          <!-- Paper links -->
-          <div class="column has-text-centered">
-            <div class="publication-links">
-              <span class="link-block">
-                <a href="assets/CameraTracking_Democratisation_Paper.pdf" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Journal PDF</span>
-                </a>
-              </span>
-
-              <!-- Add supplementary / code if applicable -->
-              <!--
-              <span class="link-block">
-                <a href="#" target="_blank"
-                   class="external-link button is-normal is-rounded is-dark">
-                  <span class="icon"><i class="fas fa-file-pdf"></i></span>
-                  <span>Supplementary</span>
-                </a>
-              </span>
-              -->
-            </div>
-
-            <!-- Share buttons -->
-            <div class="columns is-centered" style="margin-top:0.75rem;">
-              <div class="column is-narrow">
-                <div class="buttons are-small is-centered">
-                  <a href="https://twitter.com/intent/tweet?url=https://andrewjohngilbert.github.io/CameraTrackingDemocratization/&text=Camera Tracking Systems and their Democratisation (SMPTE 2026)"
-                     target="_blank" class="button is-info is-light">
-                    <span class="icon"><i class="fab fa-twitter"></i></span><span>Tweet</span>
-                  </a>
-                  <a href="https://www.linkedin.com/shareArticle?mini=true&url=https://andrewjohngilbert.github.io/CameraTrackingDemocratization/"
-                     target="_blank" class="button is-link is-light">
-                    <span class="icon"><i class="fab fa-linkedin"></i></span><span>Share</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-
-            <!-- Short highlight box -->
-            <div class="content" style="margin-top:1rem;">
-              <div class="box" style="text-align:left;">
-                <p style="margin-bottom:0.5rem;">
+  <section class="section is-tight">
+    <div class="container">
+      <div class="summary-box">
+        <p>
                   <strong>Summary:</strong> This work analyses camera tracking systems used in virtual production, building an open-source OpenCV tracker
                   and comparing it against industry-standard tools (Blender and After Effects). By varying video noise levels and resolutions,
                   the paper evaluates performance, workflow, and the democratisation of tracking technology for the general public.
                 </p>
-                <ul style="margin-top:0;">
+                <ul>
                   <li>Builds a markerless OpenCV camera tracker to compete with commercial tools.</li>
                   <li>Studies the impact of Gaussian noise and resolution on tracking performance.</li>
                   <li>Assesses accessibility and workflow in Unreal Engine for qualitative evaluation.</li>
                 </ul>
-              </div>
-            </div>
-
-          </div><!-- column -->
-        </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- Overview System -->
-<section class="hero teaser" id="workflow">
-  <div class="container is-max-desktop">
+  <section class="section is-tight" id="workflow">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Tracking Workflow Overview</h2>
-      <h2 class="subtitle has-text-centered">
-        The camera tracking workflow begins with detection of salient features, followed by execution of the tracking algorithm, extraction of translation
-        and rotation vectors, and integration of motion over time to obtain camera coordinates and Euler angles.
-      </h2>
-      <img src="assets/CameraTracking_Democratisation_Overview.jpg" alt="Overview of a tracking system">
+      <p class="figure-caption">The camera tracking workflow begins with detection of salient features, followed by execution of the tracking algorithm, extraction of translation
+        and rotation vectors, and integration of motion over time to obtain camera coordinates and Euler angles.</p>
+      <img src="assets/CameraTracking_Democratisation_Overview.jpg" alt="Overview of a tracking system" width="1866" height="759">
       <p class="has-text-centered is-size-7 has-text-grey">
-        <strong>Figure 1.</strong> Overview of the camera tracking study. The paper compares an OpenCV-based tracker with Blender and After Effects under different video noise levels and resolutions, integrating the resulting camera paths into Unreal Engine for qualitative assessment. 
+        <strong>Figure 1.</strong> Overview of the camera tracking study. The paper compares an OpenCV-based tracker with Blender and After Effects under different video noise levels and resolutions, integrating the resulting camera paths into Unreal Engine for qualitative assessment.
       </p>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- ABSTRACT -->
-<section class="section hero is-light" id="abstract">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="abstract">
+    <div class="container is-max-desktop">
     <div class="columns is-centered has-text-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Abstract</h2>
@@ -228,30 +170,25 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-
-<!-- WORKFLOW FIGURE (FIGURE 1) -->
-<section class="hero teaser" id="workflow">
-  <div class="container is-max-desktop">
+  <section class="section" id="workflow-2">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Tracking Workflow Overview</h2>
-      <h2 class="subtitle has-text-centered">
-        The camera tracking workflow begins with detection of salient features, followed by execution of the tracking algorithm, extraction of translation
-        and rotation vectors, and integration of motion over time to obtain camera coordinates and Euler angles.
-      </h2>
-      <img src="assets/CameraTracking_Democratisation_System.jpg" alt="Overview of a tracking system">
+      <p class="figure-caption">The camera tracking workflow begins with detection of salient features, followed by execution of the tracking algorithm, extraction of translation
+        and rotation vectors, and integration of motion over time to obtain camera coordinates and Euler angles.</p>
+      <img src="assets/CameraTracking_Democratisation_System.jpg" alt="Overview of a tracking system" width="2406" height="400" loading="lazy">
       <p class="has-text-centered is-size-7 has-text-grey">
         <strong>Figure 1.</strong> Overview of a tracking system. Salient features are detected and tracked across frames, with extracted motion
         integrated over time to estimate camera movement.
       </p>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- METHODOLOGY -->
-<section class="section" id="methodology">
-  <div class="container is-max-desktop">
+  <section class="section is-band" id="methodology">
+    <div class="container is-max-desktop">
     <div class="columns is-centered">
       <div class="column is-four-fifths">
         <h2 class="title is-3">Methodology</h2>
@@ -260,17 +197,15 @@
           <p>
             The OpenCV-based tracker detects salient features using SIFT and tracks their motion via Lucas–Kanade optic flow across the video.
             From the resulting motion vectors, the Essential matrix and camera matrix are used to estimate camera pose, with translation and rotation
-            vectors integrated over time to obtain trajectories in $$x$$, $$y$$, and $$z$$. Euler angles describing roll, pitch, and yaw are extracted for
+            vectors integrated over time to obtain trajectories in <em>x</em>, <em>y</em>, and <em>z</em>. Euler angles describing roll, pitch, and yaw are extracted for
             each frame, forming a camera path that can be imported into Unreal Engine.
           </p>
-
           <h3 class="title is-5">2. Experimental Video Dataset</h3>
           <p>
-            Five 10‑second videos of a hand‑held walk along a path were recorded at $$4K$$ resolution (3840 × 2160). Each video was versioned by
+            Five 10‑second videos of a hand‑held walk along a path were recorded at <em>4K</em> resolution (3840 × 2160). Each video was versioned by
             adding Gaussian noise at 25 %, 50 %, and 75 % of pixels and by encoding at multiple resolutions (1080p, 720p, 480p). These versions
             allowed a systematic study of how noise and resolution influence tracking performance for each system.
           </p>
-
           <h3 class="title is-5">3. Comparative Tracking Systems</h3>
           <p>
             In addition to the OpenCV tracker, the study uses:
@@ -283,7 +218,6 @@
             All systems estimate camera motion, and the resulting tracks are evaluated using quantitative metrics (mean error per frame and standard deviation)
             and qualitative inspection in Unreal Engine.
           </p>
-
           <h3 class="title is-5">4. Integration into Unreal Engine</h3>
           <p>
             Camera paths extracted from each tracking system are transformed to Unreal Engine’s left‑handed coordinate system. A Python API is used to create
@@ -294,11 +228,10 @@
       </div>
     </div>
   </div>
-</section>
+  </section>
 
-<!-- KEY FIGURES (you can add more as separate sections, matching your exports) -->
-<section class="hero teaser" id="dataset-figures">
-  <div class="container is-max-desktop">
+  <section class="section" id="dataset-figures">
+    <div class="container is-max-desktop">
     <div class="hero-body">
       <h2 class="title is-3">Dataset and Experimental Setup</h2>
       <div class="content has-text-justified">
@@ -308,31 +241,26 @@
         </p>
       </div>
 
-      <!-- Noise2 -->
-      <img src="assets/CameraTracking_Democratisation_Noise.jpg" alt="Salient features detected using OpenCV">
+      <img src="assets/CameraTracking_Democratisation_Noise.jpg" alt="Salient features detected using OpenCV" width="1520" height="1802" loading="lazy">
       <p class="has-text-centered is-size-7 has-text-grey">
          Graphical representation of the effect Noise % had on x,y, and z coordinates for Video 1. The original 4K video is drawn in blue. Noise levels cause deviations from the original values, thus degrading the track’s accuracy.
       </p>
 
-      <!--  Resolution -->
-      <img src="assets/CameraTracking_Democratisation_Res.jpg" alt="Overview of the experimental workflow">
+      <img src="assets/CameraTracking_Democratisation_Res.jpg" alt="Overview of the experimental workflow" width="1528" height="1906" loading="lazy">
       <p class="has-text-centered is-size-7 has-text-grey">
         Graphical representation of the effect different Resolutions had on x,y, and z coordinates for video.
       </p>
 
-      
     </div>
   </div>
-</section>
+  </section>
 
-
-
-<!-- BibTeX -->
-<section class="section" id="BibTeX">
-  <div class="container is-max-desktop content">
-    <h2 class="title is-3">BibTeX</h2>
-    <button class="button is-small is-info" onclick="copyBibtex()">Copy BibTeX</button>
-    <pre id="bibtex-entry"><code>@article{MunozLopez2026CameraTracking,
+  <section class="section is-band" id="BibTeX">
+    <div class="container">
+      <h2 class="title is-3">BibTeX</h2>
+      <div class="bibtex-wrap">
+        <div class="bibtex-tools"><button class="button is-small copy-button" type="button" data-copy-bibtex>Copy BibTeX</button></div>
+        <pre><code id="bibtex">@article{MunozLopez2026CameraTracking,
   author  = {Irene Mu{\~n}oz L{\'o}pez and Andrew Gilbert},
   title   = {Camera Tracking Systems and their Democratisation},
   journal = {SMPTE Motion Imaging Journal},
@@ -342,38 +270,20 @@
   month   = {January/February},
   doi     = {10.5594/JMI.2026/9GPF670}
 }</code></pre>
-    <script>
-      function copyBibtex() {
-        var bib = document.getElementById('bibtex-entry').innerText;
-        navigator.clipboard.writeText(bib);
-      }
-    </script>
-  </div>
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="columns is-centered">
-      <div class="column is-8">
-        <div class="content">
-          <p>
-            <strong>Camera Tracking Systems and their Democratisation</strong> by
-            Irene Muñoz López and
-            <a href="https://andrewjohngilbert.github.io/" target="_blank">Andrew Gilbert</a>.<br>
-            <em>SMPTE Motion Imaging Journal, January/February 2026.</em><br><br>
-            This page was built using the
-            <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>
-            adapted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
-            <br>
-            Licensed under <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">
-              CC BY-SA 4.0</a>.
-          </p>
-        </div>
       </div>
     </div>
-  </div>
-</footer>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <p>Part of the research of <a href="https://andrewjohngilbert.github.io/">Dr Andrew Gilbert</a>, University of Surrey. See <a href="https://andrewjohngilbert.github.io/publications/">all publications</a>.</p>
+    <p class="share">Share this page:
+      <a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FCameraTrackingDemocratization%2F" target="_blank" rel="noopener">LinkedIn</a> ·
+      <a href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fandrewjohngilbert.github.io%2FCameraTrackingDemocratization%2F&amp;text=Camera%20Tracking%20Systems%20and%20their%20Democratisation" target="_blank" rel="noopener">X</a> ·
+      <button type="button" data-copy-link>Copy link</button>
+    </p>
+    <p>Built with the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank" rel="noopener">Academic Project Page Template</a>, adopted from <a href="https://nerfies.github.io" target="_blank" rel="noopener">Nerfies</a>. Licensed under <a rel="license noopener" href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank">CC BY-SA 4.0</a>.</p>
+  </footer>
 
 </body>
 </html>
